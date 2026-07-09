@@ -1,8 +1,8 @@
-# 🎨 Hayao Miyazaki Tribute Page
+#  Hayao Miyazaki Tribute Page
 
 A tribute website dedicated to **Hayao Miyazaki**, the legendary filmmaker and co-founder of Studio Ghibli. This project showcases his life, films, achievements, and lasting impact through an interactive and visually appealing web experience.
 
-## 🚀 Features
+##  Features
 
 * Smooth scrolling navigation
 * Custom animated cursor
@@ -13,13 +13,13 @@ A tribute website dedicated to **Hayao Miyazaki**, the legendary filmmaker and c
 * Animated progress bars
 * Responsive design for desktop and mobile devices
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * HTML5
 * CSS3
 * JavaScript
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Nancy_Task2/
@@ -30,7 +30,7 @@ Nancy_Task2/
 └── images/
 ```
 
-## ▶️ How to Run
+##  How to Run
 
 1. Clone the repository:
 
@@ -42,7 +42,7 @@ Nancy_Task2/
 
 3. Run `index.html` in your browser.
 
-## 📖 What I Learned
+##  What I Learned
 
 During this project, I learned:
 
@@ -55,7 +55,7 @@ During this project, I learned:
 * Organizing project files and assets efficiently
 * Improving user experience through animations and responsive design
 
-## 👩‍💻 Author
+##  Author
 
 **Nancy Tadvi**
 
