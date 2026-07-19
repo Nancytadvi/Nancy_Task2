@@ -30,17 +30,8 @@ Nancy_Task2/
 └── images/
 ```
 
-##  How to Run
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/Nancytadvi/Nancy_Task2.git
-   ```
-
-2. Open the project folder.
-
-3. Run `index.html` in your browser.
+##  GITHUB WEBPAGES:
+https://nancytadvi.github.io/Nancy_Task2/
 
 ##  What I Learned
 
