@@ -2,6 +2,9 @@
 
 A tribute website dedicated to **Hayao Miyazaki**, the legendary filmmaker and co-founder of Studio Ghibli. This project showcases his life, films, achievements, and lasting impact through an interactive and visually appealing web experience.
 
+##  GITHUB WEBPAGES:
+https://nancytadvi.github.io/Nancy_Task2/
+
 ##  Features
 
 * Smooth scrolling navigation
@@ -29,9 +32,6 @@ Nancy_Task2/
 ├── index.js
 └── images/
 ```
-
-##  GITHUB WEBPAGES:
-https://nancytadvi.github.io/Nancy_Task2/
 
 ##  What I Learned
 
